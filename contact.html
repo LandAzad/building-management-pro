@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt & Terminbuchung - GebäudeManagement Xavier</title>
+    <meta name="description" content="Kontaktieren Sie uns für luxuriöse Gebäudeverwaltung. Vereinbaren Sie Ihren kostenlosen Beratungstermin online - schnell, einfach und bequem.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lora:wght@400;500;600&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/splitting@1.0.6/dist/splitting.css">
+    
+    <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+    <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css_contact_file.css">
+
+</head>
+<body>
+<nav class="navbar">
+  <div class="container">
+    <div class="nav-container">
+      <div class="nav-left">
+        <a href="index.html" class="logo">
+          <img src="img/Firma_logo.jpg" alt="GebäudeManagement Xavier" class="brand-logo" />
+        </a>
+      </div>
+
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html#home" class="nav-link">Start</a></li>
+        <li><a href="index.html#about" class="nav-link">Über uns</a></li>
+        <li><a href="contact.html" class="nav-link">Kontakt</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+    <section class="page-header" id="top">
+        <div class="container">
+            <h1>Kontakt & Terminbuchung</h1>
+            <p>Kontaktieren Sie uns für luxuriöse Gebäudeverwaltung - wir freuen uns auf Ihre Anfrage</p>
+        </div>
+    </section>
+
+    <section class="contact-methods">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Wie können wir Ihnen helfen?</h2>
+                <p>Wählen Sie den für Sie bequemsten Weg der Kontaktaufnahme</p>
+            </div>
+            
+            <div class="methods-grid">
+                <div class="contact-method reveal">
+                    <div class="method-icon">📞</div>
+                    <h3>Telefonische Beratung</h3>
+                    <p>Direkte Beratung mit unseren Experten für schnelle Hilfe und erste Einschätzungen.</p>
+                    <div style="display:flex;align-items:center;gap:12px;flex-wrap:nowrap;justify-content:center;">
+                        <div class="contact-info">+49 30 12345678</div>
+                        <a href="tel:+493012345678" class="call-btn" aria-label="Anrufen +49 30 12345678" style="transform: translateY(-3px);">
+                            <span class="call-icon">📞</span>
+                        </a>
+                    </div>
+                    <div class="contact-note">Mo-Fr 8:00-18:00 Uhr, Notfall 24/7</div>
+                </div>
+
+                <div class="contact-method reveal">
+                    <div class="method-icon">✉️</div>
+                    <h3>Email-Kontakt</h3>
+                    <p>Detaillierte Anfragen und Dokumente können Sie bequem per Email an uns senden.</p>
+                    <a href="mailto:info@gebaeudemanagement-xavier.de" class="contact-info" style="color:var(--accent-red); text-decoration: none;">info@gebaeudemanagement-xavier.de</a>
+                    <div class="contact-note">Antwort innerhalb von 24 Stunden</div>
+                </div>
+
+                <div class="contact-method reveal">
+                    <div class="method-icon">🏢</div>
+                    <h3>Bürobesuch</h3>
+                    <p>Gerne begrüßen Sie in unserem Hauptbüro für persönliche Beratungsgespräche.</p>
+                    <a href="https://maps.google.com/?q=Friedrichstra%C3%9Fe+123,+Berlin" target="_blank" rel="noopener noreferrer" class="contact-info" style="color:var(--accent-red); text-decoration: none;">Friedrichstraße 123, Berlin</a>
+                    <div class="contact-note">Termine nach Vereinbarung</div>
+                </div>
+
+                <div class="contact-method reveal">
+                    <div class="method-icon">💬</div>
+                    <h3>Online-Termin</h3>
+                    <p>Buchen Sie bequem und schnell Ihren persönlichen Beratungstermin online.</p>
+                    <a href="#appointment-booking" class="contact-info cta-button" style="text-decoration: none; padding: 8px 16px; margin-top: 10px;">Jetzt buchen</a>
+                    <div class="contact-note">Kostenlose Erstberatung</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="status-section">
+        <div class="container">
+            <div class="status-grid">
+                <div class="status-item reveal">
+                    <div class="status-indicator online"></div>
+                    <h4>Bürozeiten</h4>
+                    <p>Aktuell geöffnet<br>8:00 - 18:00 Uhr</p>
+                </div>
+                <div class="status-item reveal">
+                    <div class="status-indicator online"></div>
+                    <h4>Notfall-Hotline</h4>
+                    <a href="tel:+493012345678" style="color:var(--text-grey); text-decoration: none;"><p>24/7 erreichbar<br>+49 30 12345678</p></a>
+                </div>
+                <div class="status-item reveal">
+                    <div class="status-indicator online"></div>
+                    <h4>Email-Support</h4>
+                    <a href="mailto:info@gebaeudemanagement-xavier.de" style="color:var(--text-grey); text-decoration: none;"><p>Schnelle Antwort<br>innerhalb 24h</p></a>
+                </div>
+                <div class="status-item reveal">
+                    <div class="status-indicator busy"></div>
+                    <h4>Terminverfügbarkeit</h4>
+                    <a href="#appointment-booking" style="color:var(--text-grey); text-decoration: none;"><p>Heute noch 3 Slots<br>frei</p></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="appointment-section" id="appointment-booking">
+  <div class="container">
+    <div class="section-header reveal">
+      <h2>Termin vereinbaren</h2>
+      <p>Buchen Sie Ihren kostenlosen Beratungstermin - schnell, einfach und bequem online</p>
+    </div>
+
+    <div class="booking-container">
+      <div class="booking-info reveal">
+        <h3>Was erwartet Sie?</h3>
+        <ul class="booking-benefits">
+          <li>Kostenlose Erstberatung (60 Minuten)</li>
+          <li>Analyse Ihrer Gebäudesituation</li>
+          <li>Maßgeschneiderte Lösungsvorschläge</li>
+          <li>Transparente Kostenvorstellung</li>
+          <li>Keine Verpflichtungen</li>
+          <li>Digitale oder persönliche Beratung</li>
+        </ul>
+
+        <h4 style="margin-top: 32px; margin-bottom: 16px; color: var(--text-white);">Vorbereitung:</h4>
+        <p style="color: var(--text-grey); font-size: 14px; line-height: 1.6;">
+          Bereiten Sie Informationen zu Ihrer Immobilie vor (Größe, Art, aktuelle Herausforderungen).
+          So können wir Ihnen gezieltere Lösungen anbieten.
+        </p>
+      </div>
+
+      <div class="calendly-container reveal">
+        <div class="calendly-inline-widget"
+             data-url="https://calendly.com/landkawan12/30min"
+             style="min-width:320px;height:700px;"></div>
+
+        <div style="text-align:center; margin-top:16px;">
+          <a href="https://calendly.com/landkawan12/30min"
+             target="_blank" rel="noopener noreferrer"
+             class="cta-button" style="padding:12px 20px;">
+            Termin in neuem Fenster öffnen
+          </a>
+
+          <button id="calendlyPopupBtn"
+                  class="cta-button"
+                  style="padding:12px 20px; margin-left:12px; display:none;">
+            Popup-Terminbuchung
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="contact-form-section" id="contact-form">
+        <div class="container">
+            <div class="form-container reveal">
+                <div class="form-header">
+                    <h3>Kontaktformular</h3>
+                    <p>Nutzen Sie unser Kontaktformular für detaillierte Anfragen - wir melden uns schnellstmöglich bei Ihnen</p>
+                </div>
+                
+                <div id="messageContainer"></div>
+                
+                <form id="contactForm" method="POST">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="salutation">Anrede *</label>
+                            <select id="salutation" name="salutation" required>
+                                <option value="">Bitte wählen</option>
+                                <option value="herr">Herr</option>
+                                <option value="frau">Frau</option>
+                                <option value="divers">Divers</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="firstName">Vorname *</label>
+                            <input type="text" id="firstName" name="firstName" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="lastName">Nachname *</label>
+                            <input type="text" id="lastName" name="lastName" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="company">Unternehmen</label>
+                            <input type="text" id="company" name="company">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email-Adresse *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Telefonnummer</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="inquiryType">Anfrageart *</label>
+                            <select id="inquiryType" name="inquiryType" required>
+                                <option value="">Bitte wählen</option>
+                                <option value="consultation">Erstberatung</option>
+                                <option value="quote">Angebotsanfrage</option>
+                                <option value="service">Service-Anfrage</option>
+                                <option value="emergency">Notfall-Meldung</option>
+                                <option value="partnership">Partnerschaftsanfrage</option>
+                                <option value="other">Sonstiges</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="propertyType">Immobilientyp</label>
+                            <select id="propertyType" name="propertyType">
+                                <option value="">Bitte wählen</option>
+                                <option value="residential">Wohnimmobilie</option>
+                                <option value="commercial">Gewerbeimmobilie</option>
+                                <option value="industrial">Industrieimmobilie</option>
+                                <option value="mixed">Gemischt genutzte Immobilie</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <label for="subject">Betreff *</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <label for="message">Ihre Nachricht *</label>
+                            <textarea id="message" name="message" placeholder="Beschreiben Sie hier Ihre Anfrage oder Ihr Anliegen..." required></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="preferredContact">Bevorzugte Kontaktart</label>
+                            <select id="preferredContact" name="preferredContact">
+                                <option value="">Bitte wählen</option>
+                                <option value="email">E-Mail</option>
+                                <option value="phone">Telefon</option>
+                                <option value="whatsapp">WhatsApp</option>
+                                <option value="both">Beides</option>
+                                <option value="other">Andere</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="urgency">Dringlichkeit</label>
+                            <select id="urgency" name="urgency">
+                                <option value="normal">Normal</option>
+                                <option value="urgent">Dringend</option>
+                                <option value="high">Hoch</option>
+                                <option value="emergency">Notfall</option>
+                                <option value="low">Wenig dringend</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Nachricht senden</button>
+                    <p style="margin-top:12px; color: #BFBFBF; font-size: 13px; text-align:center;">Hinweis: Das Formular wird lokal validiert und an den Server gesendet. Bei Erfolg leuchtet das Formular grün.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="locations-section" id="locations">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Standorte</h2>
+                <p>Wir sind deutschlandweit für Sie da - mit Hauptsitz in Berlin und Niederlassungen in allen wichtigen Ballungsräumen</p>
+            </div>
+            
+            <div class="locations-grid">
+                <div class="location-card reveal">
+                    <div class="location-icon">🏢</div>
+                    <h3>Hauptbüro Berlin</h3>
+                    <div class="location-address">
+                        GebäudeManagement Xavier GmbH<br>
+                        Friedrichstraße 123<br>
+                        10117 Berlin
+                    </div>
+                    <div class="location-phone">
+                        <a href="tel:+493012345678" style="color:var(--accent-red); text-decoration: none;">+49 30 12345678</a>
+                    </div>
+                    <div class="location-hours">Mo-Fr: 8:00-18:00 Uhr</div>
+                </div>
+                
+                <div class="location-card reveal">
+                    <div class="location-icon">🏢</div>
+                    <h3>Niederlassung München</h3>
+                    <div class="location-address">
+                        Marienplatz 8<br>
+                        80331 München<br>
+                        (3. Etage, Büro München)
+                    </div>
+                    <div class="location-phone">
+                        <a href="tel:+498912345678" style="color:var(--accent-red); text-decoration: none;">+49 89 12345678</a>
+                    </div>
+                    <div class="location-hours">Mo-Fr: 8:00-18:00 Uhr</div>
+                </div>
+                
+                <div class="location-card reveal">
+                    <div class="location-icon">🏢</div>
+                    <h3>Niederlassung Hamburg</h3>
+                    <div class="location-address">
+                        Jungfernstieg 16<br>
+                        20354 Hamburg<br>
+                        (Hauptbüro Hamburg)
+                    </div>
+                    <div class="location-phone">
+                        <a href="tel:+494012345678" style="color:var(--accent-red); text-decoration: none;">+49 40 12345678</a>
+                    </div>
+                    <div class="location-hours">Mo-Fr: 8:00-18:00 Uhr</div>
+                </div>
+                
+                <div class="location-card reveal">
+                    <div class="location-icon">🏢</div>
+                    <h3>Niederlassung Frankfurt</h3>
+                    <div class="location-address">
+                        Römerberg 23<br>
+                        60311 Frankfurt am Main<br>
+                        (Financial District Office)
+                    </div>
+                    <div class="location-phone">
+                        <a href="tel:+496912345678" style="color:var(--accent-red); text-decoration: none;">+49 69 12345678</a>
+                    </div>
+                    <div class="location-hours">Mo-Fr: 8:00-18:00 Uhr</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>GebäudeManagement Xavier</h4>
+                    <p>Ihr Partner für luxuriöse Gebäudeverwaltung in Deutschland. Mit über 15 Jahren Erfahrung sorgen wir für die optimale Betreuung Ihrer Premium-Immobilien.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Kontakt</h4>
+                    <p>GebäudeManagement Xavier GmbH<br>
+                    Friedrichstraße 123<br>
+                    10117 Berlin, Deutschland<br>
+                    Tel: <a href="tel:+493012345678" class="footer-link">+49 30 12345678</a><br>
+                    Email: <a href="mailto:info@gebaeudemanagement-xavier.de" class="footer-link">info@gebaeudemanagement-xavier.de</a></p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Rechtliches</h4>
+                    <p><a href="impressum.html">Impressum</a><br>
+                    <a href="datenschutz.html">Datenschutzerklärung</a><br>
+                    <a href="index.html#agb">AGB</a><br>
+                    <a href="index.html#cookies">Cookie-Richtlinie</a></p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Bürozeiten</h4>
+                    <p>Montag - Freitag: 8:00 - 18:00<br>
+                    Samstag: 9:00 - 14:00<br>
+                    Notfall-Hotline: 24/7 erreichbar<br>
+                    Termine nach Vereinbarung</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2025 GebäudeManagement Xavier GmbH. Alle Rechte vorbehalten. | <a href="index.html#impressum" style="color: inherit; text-decoration: underline;">Impressum</a> und <a href="index.html#datenschutz" style="color: inherit; text-decoration: underline;">Datenschutz</a> nach deutschem Recht</p>
+            </div>
+            
+            <div class="dev-credit">
+                <p>Website entwickelt von <span class="dev-name shimmer">Land Azad</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Default API base: if not explicitly set, use the page hostname with port 5000.
+        // This avoids IPv4/IPv6 or hostname mismatch issues when serving the page as http://localhost:8000
+        if (typeof window.API_BASE === 'undefined') {
+            const host = window.location.hostname || 'localhost';
+            window.API_BASE = window.location.protocol + '//' + host + ':5000';
+        }
+    </script>
+    <script src="main.js"></script>
+    <script>
+        // Calendly fallback: show a popup button if the inline widget fails to load
+        (function() {
+            var popupBtn = document.getElementById('calendlyPopupBtn');
+            var calendlyWidget = document.querySelector('.calendly-inline-widget');
+            // Ensure the URL matches the data-url attribute
+            var calendlyUrl = calendlyWidget && calendlyWidget.getAttribute('data-url') || 'https://calendly.com/landkawan12/30min';
+
+            function showPopupBtn() {
+                if (popupBtn) popupBtn.style.display = 'inline-block';
+            }
+
+            // If Calendly script has not initialized the inline widget after 3s, show fallback
+            setTimeout(function() {
+                // Check for iframe inside the widget (Calendly injects an iframe)
+                var iframe = calendlyWidget && calendlyWidget.querySelector('iframe');
+                if (!iframe) {
+                    showPopupBtn();
+                } else {
+                    // Sometimes iframe exists but cannot communicate; still keep fallback available after load error
+                    iframe.addEventListener('load', function() {
+                        // nothing: assume working
+                    });
+                    // If iframe throws an error event (rare), show fallback
+                    iframe.addEventListener('error', showPopupBtn);
+                }
+            }, 3000);
+
+            // On click, open Calendly popup widget (Calendly script must be loaded)
+            if (popupBtn) {
+                popupBtn.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    if (window.Calendly && typeof window.Calendly.initPopupWidget === 'function') {
+                        window.Calendly.initPopupWidget({ url: calendlyUrl });
+                    } else {
+                        // Fallback: open in new tab/window
+                        window.open(calendlyUrl, '_blank', 'noopener');
+                    }
+                });
+            }
+        })();
+    </script>
+</body>
+</html>

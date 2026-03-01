@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GebäudeManagement Xavier - Professionelle Gebäudeverwaltung</title>
+    <meta
+      name="description"
+      content="Luxuriöse Gebäudeverwaltung und Facility Management Services. Vertrauen Sie auf unsere Expertise für effiziente Gebäudebetreuung in höchster Qualität."
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lora:wght@400;500;600&family=Open+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- External Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css"
+    />
+<!--
+    <form id="contactForm">
+      <input type="text" name="name" placeholder="Name" required />
+      <input type="email" name="email" placeholder="Email" required />
+      <textarea name="message" placeholder="Nachricht" required></textarea>
+      <button type="submit">Senden</button>
+    </form>
+-->
+    <script>
+      document
+        .getElementById("contactForm")
+        .addEventListener("submit", async function (e) {
+          e.preventDefault();
+          const formData = {
+            name: this.name.value,
+            email: this.email.value,
+            message: this.message.value,
+          };
+
+          const response = await fetch("http://127.0.0.1:5000/api/contact", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(formData),
+          });
+
+          const result = await response.json();
+          alert(result.message);
+        });
+    </script>
+
+       
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+   <!-- Navigation -->
+<nav class="navbar">
+  <div class="nav-container">
+    <!-- Left: Logo -->
+    <div class="nav-left">
+      <a href="indexhtml" class="logo">
+        <img src="img/Firma_logo.jpg" alt="GebäudeManagement Xavier" class="brand-logo" />
+      </a>
+    </div>
+
+    <!-- Center: optional site title (hidden on mobile) -->
+    <div class="nav-center">
+      <!-- <span class="logo-text">GebäudeManagement Xavier</span> -->
+    </div>
+
+    <!-- Right: Hamburger -->
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <!-- Dropdown Menu -->
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="#home" class="nav-link">Start</a></li>
+      <li><a href="#about" class="nav-link">Über uns</a></li>
+      <li><a href="contact.html" class="nav-link">Kontakt</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-subtitle">Exzellenz in der Gebäudeverwaltung</div>
+          <h1 class="big-center-text">Gebäudeverwaltung für Ihre Immobilie</h1>
+          <p>
+            Vertrauen Sie auf unsere jahrelange Erfahrung in der effizienten
+            Verwaltung und Betreuung von Gewerbeimmobilien. Wir sorgen für
+            reibungslose Abläufe und maximale Wertschöpfung mit höchster
+            Präzision und Professionalität.
+          </p>
+          <a href="contact.html" class="cta-button">Kostenlose Beratung</a>
+          <a href="#services" class="cta-button secondary">Unsere Leistungen</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Company Story Section -->
+    <section class="section company-story" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Unsere Geschichte</h2>
+          <p>
+            Exzellenz seit über 15 Jahren - Ihr Partner für luxuriöse
+            Gebäudeverwaltung
+          </p>
+        </div>
+
+        <div class="story-container">
+          <div class="story-content reveal">
+            <h3>Maßstäbe setzen in der Gebäudeverwaltung</h3>
+            <p>
+              Seit über 15 Jahren steht GebäudeManagement Xavier für Excellence
+              in der Gebäudeverwaltung. Gegründet mit der Vision, die Standards
+              der Immobilienbetreuung in Deutschland zu revolutionieren, haben
+              wir uns zu einem führenden Anbieter im Luxury Facility Management
+              entwickelt.
+            </p>
+            <p>
+              Unser Erfolg basiert auf der Kombination von traditioneller
+              deutscher Gründlichkeit mit modernster Technologie und einem
+              unerschütterlichen Anspruch an Qualität. Wir verstehen Gebäude
+              nicht nur als Sachwerte, sondern als lebendige Umgebungen, in
+              denen Menschen arbeiten und leben.
+            </p>
+            <p>
+              Mit einem Team von über 150 qualifizierten Fachkräften betreuen
+              wir mehr als 500 Premium-Immobilien deutschlandweit. Unser Fokus
+              liegt auf nachhaltigen Lösungen, die sowohl ökologische als auch
+              wirtschaftliche Vorteile für unsere exklusiven Kunden bringen.
+            </p>
+          </div>
+          <div class="story-image reveal">
+            <img
+              src="resources/team-professional.jpg"
+              alt="Unser professionelles Team"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Unsere Werte</h2>
+          <p>
+            Die Grundprinzipien, die unser Handeln leiten und die Grundlage für
+            Ihr Vertrauen in uns sind
+          </p>
+        </div>
+
+        <div class="values-grid">
+          <div class="value-card reveal">
+            <div class="value-icon">🎯</div>
+            <h3>Exzellenz</h3>
+            <p>
+              Wir streben nach höchsten Qualitätsstandards in allen Bereichen
+              unserer Dienstleistungen. Jede Aufgabe wird mit Präzision und
+              Hingabe ausgeführt, um über Ihre Erwartungen hinauszugehen.
+            </p>
+          </div>
+
+          <div class="value-card reveal">
+            <div class="value-icon">🤝</div>
+            <h3>Vertrauen</h3>
+            <p>
+              Transparenz und Ehrlichkeit sind die Grundlage unserer
+              Kundenbeziehungen. Wir kommunizieren offen und halten unsere
+              Versprechen - das ist die Basis für langfristige Partnerschaften.
+            </p>
+          </div>
+
+          <div class="value-card reveal">
+            <div class="value-icon">🌱</div>
+            <h3>Nachhaltigkeit</h3>
+            <p>
+              Umweltverantwortung ist für uns keine Option, sondern eine
+              Verpflichtung. Wir integrieren nachhaltige Praktiken in alle
+              unsere Prozesse und helfen Ihnen, Ihre ökologische Bilanz zu
+              verbessern.
+            </p>
+          </div>
+
+          <div class="value-card reveal">
+            <div class="value-icon">💡</div>
+            <h3>Innovation</h3>
+            <p>
+              Wir nutzen modernste Technologien und innovative Ansätze, um
+              effizientere und kostengünstigere Lösungen für Ihre Gebäude zu
+              entwickeln. Fortlaufende Weiterbildung sichert unseren
+              technologischen Vorsprung.
+            </p>
+          </div>
+
+          <div class="value-card reveal">
+            <div class="value-icon">👥</div>
+            <h3>Menschlichkeit</h3>
+            <p>
+              Hinter jedem Gebäude stehen Menschen. Wir behandeln alle mit
+              Respekt und Würde - ob Kunden, Mitarbeiter oder Bewohner.
+              Menschliche Wärme kombiniert mit professioneller Effizienz.
+            </p>
+          </div>
+
+          <div class="value-card reveal">
+            <div class="value-icon">⚡</div>
+            <h3>Effizienz</h3>
+            <p>
+              Zeit ist Geld - besonders in der Immobilienwirtschaft. Unsere
+              optimierten Prozesse und schnellen Reaktionszeiten minimieren
+              Ausfallzeiten und maximieren die Produktivität Ihrer Gebäude.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Calculator Section -->
+    <section class="section calculator-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Kostenkalkulator</h2>
+          <p>
+            Berechnen Sie schnell und unverbindlich die geschätzten Kosten für
+            unsere Dienstleistungen
+          </p>
+        </div>
+
+        <div class="calculator-container">
+          <form class="calculator-form" id="calculatorForm">
+            <div class="form-group">
+              <label for="propertyType">Immobilientyp</label>
+              <select id="propertyType" required>
+                <option value="">Bitte wählen</option>
+                <option value="residential">Wohnimmobilie</option>
+                <option value="commercial">Gewerbeimmobilie</option>
+                <option value="industrial">Industrieimmobilie</option>
+                <option value="mixed">Gemischt genutzte Immobilie</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="propertySize">Größe (m²)</label>
+              <input
+                type="number"
+                id="propertySize"
+                min="50"
+                max="50000"
+                placeholder="z.B. 1000"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="serviceLevel">Service-Level</label>
+              <select id="serviceLevel" required>
+                <option value="">Bitte wählen</option>
+                <option value="basic">Basic (Grundverwaltung)</option>
+                <option value="premium">Premium (Erweiterte Verwaltung)</option>
+                <option value="full">Full-Service (Komplettverwaltung)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="location">Standort</label>
+              <select id="location" required>
+                <option value="">Bitte wählen</option>
+                <option value="berlin">Berlin</option>
+                <option value="munich">München</option>
+                <option value="hamburg">Hamburg</option>
+                <option value="frankfurt">Frankfurt</option>
+                <option value="cologne">Köln</option>
+                <option value="other">Anderer Standort</option>
+              </select>
+            </div>
+
+            <button type="submit" class="calculate-btn">
+              Kosten berechnen
+            </button>
+          </form>
+
+          <div class="result-container" id="resultContainer">
+            <h3>Geschätzte monatliche Kosten</h3>
+            <div class="result-price" id="resultPrice">€0</div>
+            <p id="resultDescription">
+              Basierend auf Ihren Angaben haben wir eine erste Kostenschätzung
+              erstellt.
+            </p>
+            <a href="contact.html" class="cta-button"
+              >Kostenloses Angebot einholen</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="section team-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Unser Expertenteam</h2>
+          <p>
+            Qualifizierte Experten, die sich der optimalen Betreuung Ihrer
+            Immobilien verschrieben haben
+          </p>
+        </div>
+
+        <div class="team-grid">
+          <div class="team-member reveal">
+            <img
+              src="resources/team-professional.jpg"
+              alt="Dr. Klaus Richter"
+              class="member-photo"
+            />
+            <div class="member-info">
+              <h3>Dr. Klaus Richter</h3>
+              <div class="member-position">
+                Geschäftsführender Gesellschafter
+              </div>
+              <p class="member-bio">
+                15 Jahre Erfahrung im Facility Management, MBA in
+                Immobilienwirtschaft, Schwerpunkt auf technische
+                Gebäudeausrüstung und digitale Transformation.
+              </p>
+            </div>
+          </div>
+
+          <div class="team-member reveal">
+            <img
+              src="resources/team-professional.jpg"
+              alt="Sarah Müller"
+              class="member-photo"
+            />
+            <div class="member-info">
+              <h3>Sarah Müller</h3>
+              <div class="member-position">Leiterin Operations</div>
+              <p class="member-bio">
+                Zertifizierte Facility Managerin, Spezialistin für nachhaltige
+                Gebäudebetreuung und Prozessoptimierung mit Fokus auf
+                Kundenzufriedenheit.
+              </p>
+            </div>
+          </div>
+
+          <div class="team-member reveal">
+            <img
+              src="resources/team-professional.jpg"
+              alt="Markus Weber"
+              class="member-photo"
+            />
+            <div class="member-info">
+              <h3>Markus Weber</h3>
+              <div class="member-position">Leiter Technik</div>
+              <p class="member-bio">
+                Diplom-Ingenieur für Gebäudetechnik, Experte für HVAC-Systeme
+                und intelligente Gebäudesteuerung, zertifiziert nach DIN EN
+                15232.
+              </p>
+            </div>
+          </div>
+
+          <div class="team-member reveal">
+            <img
+              src="resources/team-professional.jpg"
+              alt="Lisa Schmidt"
+              class="member-photo"
+            />
+            <div class="member-info">
+              <h3>Lisa Schmidt</h3>
+              <div class="member-position">Leiterin Finanzen</div>
+              <p class="member-bio">
+                Steuerberaterin mit Schwerpunkt Immobilienwirtschaft,
+                verantwortlich für Budgetplanung, Finanzcontrolling und
+                Kostenoptimierung.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Was unsere Kunden sagen</h2>
+          <p>
+            Überzeugen Sie sich von der Qualität unserer Arbeit durch die
+            Stimmen zufriedener Kunden
+          </p>
+        </div>
+
+        <div class="splide" id="testimonial-slider">
+          <div class="splide__track">
+            <ul class="splide__list">
+              <li class="splide__slide">
+                <div class="testimonial-card">
+                  <div class="rating">★★★★★</div>
+                  <p class="testimonial-quote">
+                    "Die Professionalität und Zuverlässigkeit von
+                    GebäudeManagement Xavier ist beeindruckend. Unsere
+                    Betriebskosten konnten um 15% reduziert werden."
+                  </p>
+                  <div class="testimonial-author">Dr. Markus Weber</div>
+                  <div class="testimonial-company">
+                    Geschäftsführer, TechSolutions GmbH
+                  </div>
+                </div>
+              </li>
+              <li class="splide__slide">
+                <div class="testimonial-card">
+                  <div class="rating">★★★★★</div>
+                  <p class="testimonial-quote">
+                    "Schnelle Reaktionszeiten und kompetente Mitarbeiter. Unser
+                    Gebäude läuft seit Jahren reibungslos dank ihrer Betreuung."
+                  </p>
+                  <div class="testimonial-author">Sarah Müller</div>
+                  <div class="testimonial-company">
+                    Facility Manager, Global Corp
+                  </div>
+                </div>
+              </li>
+              <li class="splide__slide">
+                <div class="testimonial-card">
+                  <div class="rating">★★★★★</div>
+                  <p class="testimonial-quote">
+                    "Hervorragende Beratung und maßgeschneiderte Lösungen. Die
+                    Digitalisierung unserer Gebäudesteuerung war ein voller
+                    Erfolg."
+                  </p>
+                  <div class="testimonial-author">Thomas Schmidt</div>
+                  <div class="testimonial-company">
+                    Immobilien Direktor, Invest AG
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Indicators -->
+    <section class="section trust-indicators">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Unsere Erfolgszahlen</h2>
+          <p>
+            Zahlen, die für sich sprechen - Vertrauen Sie auf bewährte Expertise
+          </p>
+        </div>
+
+        <div class="trust-grid">
+          <div class="trust-item reveal">
+            <h3>500+</h3>
+            <p>Verwaltete Immobilien</p>
+          </div>
+          <div class="trust-item reveal">
+            <h3>15</h3>
+            <p>Jahre Erfahrung</p>
+          </div>
+          <div class="trust-item reveal">
+            <h3>98%</h3>
+            <p>Kundenzufriedenheit</p>
+          </div>
+          <div class="trust-item reveal">
+            <h3>24/7</h3>
+            <p>Notfall-Support</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section
+      class="section"
+      style="background: var(--bg-black); text-align: center"
+    >
+      <div class="container">
+        <div class="reveal">
+          <h2
+            style="
+              font-family: 'Playfair Display', serif;
+              font-size: 30px;
+              color: var(--text-white);
+              margin-bottom: 24px;
+              text-transform: uppercase;
+            "
+          >
+            Bereit für die nächste Stufe?
+          </h2>
+          <p
+            style="
+              font-size: 20px;
+              margin-bottom: 48px;
+              max-width: 600px;
+              margin-left: auto;
+              margin-right: auto;
+            "
+          >
+            Kontaktieren Sie uns noch heute für eine kostenlose Beratung und
+            erfahren Sie, wie wir Ihre Immobilie optimieren können.
+          </p>
+          <a href="contact.html" class="cta-button" style="margin: 0 16px"
+            >Kostenlose Beratung</a
+          >
+          <a
+            href="tel:+493012345678"
+            class="cta-button secondary"
+            style="margin: 0 16px"
+            >Jetzt anrufen</a
+          >
+        </div>
+      </div>
+    </section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      <!-- Kontakt -->
+      <div class="footer-section">
+        <h3>Kontakt</h3>
+        <p>📍 Neuss, Deutschland</p>
+        <p>📞 +49 1575 9032451</p>
+        <p>📧info@xavier-firma.de</p>
+      </div>
+
+      <!-- Öffnungszeiten -->
+      <div class="footer-section">
+        <h3>Öffnungszeiten</h3>
+        <p>Mo - Fr: 08:00 - 18:00</p>
+        <p>Sa: 09:00 - 15:00</p>
+      </div>
+
+      <!-- Rechtliches -->
+      <div class="footer-section">
+        <h3>Rechtliches</h3>
+        <p><a href="impressum.html">Impressum</a></p>
+        <p><a href="datenschutz.html">Datenschutz</a></p>
+      </div>
+    </div>
+
+    <hr style="border: 0; height: 1px; background: rgba(255,255,255,0.1); margin: 20px 0;">
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 GebäudeManagement Xavier GmbH. Alle Rechte vorbehalten.</p>
+    </div>
+
+    <div class="dev-credit">
+      <p>Website entwickelt von <span class="dev-name shimmer">Land Azad</span></p>
+    </div>
+  </div>
+</footer>
+
+    <script src="main.js"></script>
+  </body>
+
+</html>
+
+
+
